@@ -5,6 +5,7 @@ namespace AOC2026
                 public void Solve(List<string> data)
                 {
                         //TODO
+                        Console.WriteLine("Hello World!");
                 }
         }
 }
