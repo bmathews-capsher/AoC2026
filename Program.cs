@@ -4,7 +4,7 @@
     {
         public static void Main(string[] args)
         {
-            Runner.Run("02", false, "A");
+            Runner.Run("04", false, "A");
         }
     }
 }
