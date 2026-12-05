@@ -8,9 +8,12 @@ namespace AOC2026
                         HashSet<long> result = new();
                         result.Add(0);
 
+                        HashSet<long> output = new();
+                        output.UnionWith(result);
+
                         while (true)
                         {
-                                HashSet<long> output = ComputeAll(result);
+                                output = ComputeAll(output);
 
                                 output.ExceptWith(result);
 
