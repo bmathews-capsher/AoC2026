@@ -1,8 +1,5 @@
 namespace AOC2026
 {
-        //tried
-        //-6283.5, -7737
-
         public class Day07B
         {
                 const double EPSILON = 0.0000001;
