@@ -145,10 +145,5 @@ namespace AOC2026
 
                         return null;
                 }
-
-                public string PrintPosition((int x, int y) position)
-                {
-                        return "(" + position.x + ", " + position.y + ")";
-                }
         }
 }
