@@ -1,6 +1,5 @@
 namespace AOC2026
 {
-        //13461 - low
         public class Day06A
         {
                 Dictionary<string, Node> NodeLookup = new();
