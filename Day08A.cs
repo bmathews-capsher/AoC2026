@@ -1,6 +1,5 @@
 namespace AOC2026
 {
-        //13461 - low
         public class Day08A
         {
                 public void Solve(List<string> data)
